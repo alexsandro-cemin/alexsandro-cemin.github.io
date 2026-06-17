@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-top">
+      <h1>Meu Blog</h1>
+      <div class="controles">
+        <button id="btn-fonte-menor" onclick="diminuirFonte()">A-</button>
+        <button id="btn-fonte-maior" onclick="aumentarFonte()">A+</button>
+        <button id="btn-dark" onclick="alternarDarkMode()">🌙 Dark Mode</button>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Sobre Mim</a></li>
+        <li><a href="curriculum.html">Currículo</a></li>
+        <li><a href="contact.html">Contato</a></li>
+        <li><a href="receitas.html">Receitas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Receitas Favoritas</h2>
+      <p>Uma seleção das receitas que eu mais gosto</p>
+
+      <ul class="lista-receitas">
+
+        <li class="card-receita">
+          <h3>🍫 Bolo de Chocolate</h3>
+          <p>bolo de chocolate é muito bom é o meu bolo preferido</p>
+          <span class="tag">Sobremesa</span>
+        </li>
+
+        <li class="card-receita">
+          <h3>🥩🔥 churrasco</h3>
+          <p>churrasco é a minha comida preferida.</p>
+          <span class="tag">Prato Principal</span>
+        </li>
+
+        <li class="card-receita">
+          <h3>🍔 Xis</h3>
+          <p>um xis tudo não tem coisa melhor.</p>
+          <span class="tag">Lanche</span>
+        </li>
+
+        <li class="card-receita destaque">
+          <h3>🍮 Mousse de Maracujá</h3>
+          <p>muito bom. A receita favorita da família!</p>
+          <span class="tag">Sobremesa</span>
+          <br>
+          <a href="mousse-maracuja.html" class="btn-receita">Ver receita completa →</a>
+        </li>
+
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Meu Blog. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

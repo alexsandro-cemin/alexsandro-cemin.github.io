@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Blog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-top">
+      <h1>Meu Blog</h1>
+      <p>Alexsandro de Oliveira Cemin</p>
+      <div class="controles">
+        <button id="btn-fonte-menor" onclick="diminuirFonte()">A-</button>
+        <button id="btn-fonte-maior" onclick="aumentarFonte()">A+</button>
+        <button id="btn-dark" onclick="alternarDarkMode()">🌙 Dark Mode</button>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Sobre Mim</a></li>
+        <li><a href="curriculum.html">Currículo</a></li>
+        <li><a href="contact.html">Contato</a></li>
+        <li><a href="receitas.html">Receitas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="introducao">
+      <h2>Bem-vindo ao meu blog!</h2>
+      <p>Aqui compartilho experiências, reflexões e um pouco da minha trajetória acadêmica e profissional.</p>
+    </section>
+
+    <section class="ultimas-postagens">
+      <h2>Últimas Postagens</h2>
+
+      <article>
+        <h3>Minha primeira semana na UPF</h3>
+        <p class="data">17 de junho de 2026</p>
+        <p>Uma experiência incrível de adaptação à vida universitária e aos novos desafios...</p>
+        <a href="#">Ler mais</a>
+      </article>
+
+      <article>
+        <h3>O que aprendi em Web Lab</h3>
+        <p class="data">17 de junho de 2026</p>
+        <p>HTML, CSS e JavaScript: como esses três pilares formam a base do desenvolvimento web...</p>
+        <a href="#">Ler mais</a>
+      </article>
+
+      <article>
+        <h3>Receitas que me salvaram na faculdade</h3>
+        <p class="data">17 de junho de 2026</p>
+        <p>Cozinhar pode ser simples e barato. Veja algumas receitas práticas do dia a dia...</p>
+        <a href="receitas.html">Ler mais</a>
+      </article>
+
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
